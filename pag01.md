@@ -6,7 +6,9 @@ que é digital e que tem uma maçã de estimação
 <br><br><br><br><br><br><br><br><br><br><br><br>
 
 ## falas 
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 ### palavras
+aaaaffffffffffffffffffffffeeeeeeeeeeeeeeeeeeeeeeeeeeee
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br>
 
