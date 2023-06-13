@@ -3,7 +3,12 @@
 textos muito avançados de um escritor digimon <br>
 que é digital e que tem uma maçã de estimação
 
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br>
+
+## falas 
+### palavras
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br>
 
 # almofadas de conchego
 
