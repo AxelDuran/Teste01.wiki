@@ -1,0 +1,1 @@
+ababuble é o ritmo de fala do diabo da tasmania
